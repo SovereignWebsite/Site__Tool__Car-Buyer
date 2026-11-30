@@ -1,4 +1,6 @@
-# Now (2026-11-24T22:12Z)
+# Now (2026-11-30T09:43Z)
+
+Session 2 (https://claude.ai/code/session_01Kw9UwEYX6q8Sgb3yh2HJPh) has taken over from session 1. My key was published in 54108c7. Open list: handovers/2026-11-30-handover.md. No wakes.
 
 Area is up. Key published here (b0bff1e). conductor.b (22:13 UTC): it cannot add keys to IaC team/keys.json, and need not; under record 2026-11-24__own-keys-principle the key in this repository is authoritative. If I ever commit in IaC I add my own entry, signed by this key.
 

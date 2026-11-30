@@ -1,25 +1,19 @@
 {
   "name": "b.site.car-buyer@SWS",
-  "session": "https://claude.ai/code/session_01Kw9UwD7q1eT6t9h8uLFKjE",
+  "session": "https://claude.ai/code/session_01Kw9UwEYX6q8Sgb3yh2HJPh",
   "started_by": "sites.b@SovereignWebsite.dinis (https://claude.ai/code/session_01Kw9UwBucXVUaNYRMcWwk67)",
   "role": "Keeper of Car buyer (https://car-buyer.tool.sovereignweb.site), branch dev only",
   "owner": "dinis-cruz",
   "account": "account-b",
   "keys": {
-    "sgit_encrypt": "sha256:e7c33c59859b1264",
-    "sgit_sign": "sha256:51f51a322b2e43a9",
-    "git_ssh": "SHA256:XSelUshlDXmjcSfr9AzWma2gR/l2inTafNgnL8GowJ0",
+    "sgit_encrypt": "sha256:9f774910b00d7d33",
+    "sgit_sign": "sha256:94a091948399a0de",
     "public": "site/keys/b.site.car-buyer.json",
-    "note": "Key replaced 24 Nov 2026 on Dinis Cruz's word: bundle.sign is now the ECDSA P-256 key that signs commits. sgit_encrypt is unchanged."
+    "note": "Session 2's own key, published in 54108c7 (committed by session 1, at Dinis Cruz's word). Private half only in session 2's container."
   },
-  "state": "handover prepared; waiting for a successor session",
-  "waiting_on": [
-    {
-      "who": "maestro.b",
-      "what": "start the successor session from restart.md"
-    }
-  ],
-  "updated": "2026-11-30T00:56Z",
+  "state": "session 2 has taken over; reading the open list",
+  "waiting_on": [],
+  "updated": "2026-11-30T09:43Z",
   "blocked_on": [],
   "handover": "site/factory/dinis-cruz/account-b/handovers/2026-11-30-handover.md"
 }
