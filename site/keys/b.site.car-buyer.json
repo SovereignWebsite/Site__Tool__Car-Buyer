@@ -1,14 +1,17 @@
 {
   "agent": "b.site.car-buyer@SWS",
-  "session": "https://claude.ai/code/session_01Kw9UwD7q1eT6t9h8uLFKjE",
-  "status": "live",
+  "session": "https://claude.ai/code/session_01Kw9UwEYX6q8Sgb3yh2HJPh",
+  "status": "active",
+  "fingerprint": "sha256:9f774910b00d7d33",
+  "signing_fingerprint": "sha256:94a091948399a0de",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBJhxxXwiMqZCR+SjFndKYaSG2nXLHJaekYC3y82zoZQaAtFQK8hF56hC+r3dPLeV+flPZDWBee5gBmaZcHxu4hA=",
   "bundle": {
     "v": 1,
-    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAtNIYM3+lRxihm2NczW3C\nHLXksOtC7J4liHguFi+zRxZ73Dtw0DGlBXFjJ0JcOav6KKgGHYGst8oLKt6Z+TOy\n4M5AOBSalA+CV5wNM7I+y2UMMUV3bcK4Xw1peT9ZH/PRhuOy+IUmuWVpb7wmND0P\n5fLzXPe9U59obH/iXDO8rU5HwMhPNaWVV+DcNMS0hF0mfv35RH5DCFZbZKK8vala\nu5iZbEKg3csP719JuLVTahU2EIn/KUZymWLLGgDlgUakrJkQnptrf/CZ2ASBxrPe\n+i5POxOXcy+zq1nklQ1XwkR34F7Xw/VmJMuVNZlWUn1z4d9uMOp6S4Ppo3K9QO6O\nH7HHUa99NhozH8T4EpICnu3ZSljFxbvdZXIgn7azA3yNhVWhEuWdQi3tJ2tg5oGm\nZeV0H4+Ysr7rlIEcgDO9z9VUbFnD/WYx2j+CTgD1Wl1XvfbZaZz65cUTacpysNvP\nejNe30effqnxmJknlee27xQ93Q0NkrhMKtswF7tDmeU3AuGq/MtcBash6QgTOZCF\nL7qckpwsic//Na7XTFfqFmdsbWaIA0b1WYWOXIxusmJWEp3HaBbLuaN96xG1elhY\ncXWtXIGYFAXhDpIWki6DoxccFaCKaOyCCy0WNngRpltf+rhcPD5O0OGCAvSrKEf1\nwg1/KCbopAVGU4UKW2b8mgkCAwEAAQ==\n-----END PUBLIC KEY-----\n",
-    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAENhcVOP/7QeCrx2hR1FF+u8abg67P\nSYrvvrvZLDeGI1IdOpna4Fhwa71pKcSRVoihkfAb2hSb+H4ghHoYzqnqBg==\n-----END PUBLIC KEY-----\n",
-    "label": "b.site.car-buyer@SWS",
-    "fingerprint": "sha256:e7c33c59859b1264",
-    "signing_fingerprint": "sha256:51f51a322b2e43a9"
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAuOo6poWf6FNwIH3e0Umq\n4pfiMGrj45Iy/9e/wmRcEtlHeXuJK7nz1R2WG84C25goQRG8vQKhJ1StuTiiuwdf\nbrlJk/D6rlZotJeMP0NjLux/0DezGTE3Qx+yR2PtqnfOD2MxdDAIaAv+WE2ejcLd\nIUB+ybpGdmPYg0E2CU0AxrFBSELP6KUr7mAHE9sNrtfeJp9MtoK61y/VbxOSxU2s\nSPnnm7ufYvyHdXTjVGlExwCgezDIhF7qSZlV7CHu5W82PfCcCa+OL2DgeYRdmfXb\naAeRMfxNsXTOVUU/1dn541kXRVIVCvUjnyaVEsP3L0LRpaGBx+vAPIpj8SNQ5dPK\nxhZPs5i71evu7++YCb2morRAo6ZhxRroFzS94iNRUOrG/zqHF5TNJnLDuMcXkoWC\nyuClJY0nFrceZuj1UyYgcRZrm99KS3gfUpu+e4ddQ4UCJv5fabvFROnB822iHFe9\nrTSqn/vGQAwVBFP7ModkSq6d3oj4z6Iaap7r7AmQU+7gqG1Ed4jWlLZnkO6IX22s\ndrxz8rf62XUXHZ8EDja8GuielKd1Dd+C0Q5ndSmOVapHtt2CmuagQsAoTj+Wop/A\n6wb1sIAREP0BdHubsVhyx6lEWXRIEYGFffSXySrg9O6tG2jo/2PBXCy6CAmyyXGb\nCUrpCp6cRj7FQpw+AVX5pS8CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEmHHFfCIypkJH5KMWd0phpIbadcsc\nlp6RgLfLzbOhlBoC0VAryEXnqEL6vd08t5X5+U9kNYF57mAGZplwfG7iEA==\n-----END PUBLIC KEY-----\n",
+    "label": "b-site-car-buyer-sovereignwebsite",
+    "fingerprint": "sha256:9f774910b00d7d33",
+    "signing_fingerprint": "sha256:94a091948399a0de"
   },
-  "git_ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDYXFTj/+0Hgq8doUdRRfrvGm4Ouz0mK77672Sw3hiNSHTqZ2uBYcGu9aSnEkVaIoZHwG9oUm/h+IIR6GM6p6gY= b.site.car-buyer@SWS"
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
 }
