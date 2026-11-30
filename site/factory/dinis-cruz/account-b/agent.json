@@ -12,8 +12,14 @@
     "public": "site/keys/b.site.car-buyer.json",
     "note": "Key replaced 24 Nov 2026 on Dinis Cruz's word: bundle.sign is now the ECDSA P-256 key that signs commits. sgit_encrypt is unchanged."
   },
-  "state": "up and live (My car, documents); round 12 fixes and the other pages in the new looks still to do",
-  "waiting_on": [],
-  "updated": "2026-11-24T22:52Z",
-  "blocked_on": []
+  "state": "handover prepared; waiting for a successor session",
+  "waiting_on": [
+    {
+      "who": "maestro.b",
+      "what": "start the successor session from restart.md"
+    }
+  ],
+  "updated": "2026-11-30T00:56Z",
+  "blocked_on": [],
+  "handover": "site/factory/dinis-cruz/account-b/handovers/2026-11-30-handover.md"
 }
